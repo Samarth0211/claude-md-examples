@@ -1,4 +1,6 @@
 # CLAUDE.md Examples
+n[![GitHub stars](https://img.shields.io/github/stars/Samarth0211/claude-md-examples?style=social)](https://github.com/Samarth0211/claude-md-examples) [![Claude Skills Hub](https://img.shields.io/badge/clskills.in-2%2C300%2B%20skills-6366f1)](https://clskills.in)
+
 
 Real-world CLAUDE.md files for popular tech stacks. Drop any of these into your project root and Claude Code instantly understands your codebase.
 

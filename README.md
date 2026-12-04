@@ -1,10 +1,10 @@
 # CLAUDE.md Examples
-n[![GitHub stars](https://img.shields.io/github/stars/Samarth0211/claude-md-examples?style=social)](https://github.com/Samarth0211/claude-md-examples) [![Claude Skills Hub](https://img.shields.io/badge/clskills.in-2%2C300%2B%20skills-6366f1)](https://clskills.in)
+[![GitHub stars](https://img.shields.io/github/stars/Samarth0211/claude-md-examples?style=social)](https://github.com/Samarth0211/claude-md-examples) [![Claude Skills Hub](https://img.shields.io/badge/clskillshub.com-2%2C400%20skills-6366f1)](https://clskillshub.com)
 
 
 Real-world CLAUDE.md files for popular tech stacks. Drop any of these into your project root and Claude Code instantly understands your codebase.
 
-> **Generate a custom CLAUDE.md for YOUR project (free): [clskills.in/claude-md-generator](https://clskills.in/claude-md-generator)**
+> **Generate a custom CLAUDE.md for YOUR project (free): [clskillshub.com/claude-md-generator](https://clskillshub.com/claude-md-generator)**
 
 ## What is CLAUDE.md?
 
@@ -206,14 +206,13 @@ A `CLAUDE.md` file tells Claude Code how to work with your specific project — 
 
 Don't see your stack? Generate a custom CLAUDE.md for free:
 
-**[clskills.in/claude-md-generator](https://clskills.in/claude-md-generator)** — Fill out a form about your project, AI generates a personalized CLAUDE.md in seconds.
+**[clskillshub.com/claude-md-generator](https://clskillshub.com/claude-md-generator)** — Fill out a form about your project, AI generates a personalized CLAUDE.md in seconds.
 
 ## More Resources
 
-- **2,300+ Claude Code Skills:** [clskills.in](https://clskills.in)
-- **10 AI Agents:** [clskills.in/agents](https://clskills.in/agents)
-- **100 Claude Secret Codes:** [clskills.in/prompts](https://clskills.in/prompts)
+- **2,400 Claude Code Skills:** [clskillshub.com](https://clskillshub.com)
+- **100 Claude Secret Codes:** [clskillshub.com/prompts](https://clskillshub.com/prompts)
 
 ---
 
-Made by [Samarth Bhamare](https://github.com/Samarth0211) | [Claude Skills Hub](https://clskills.in)
+Made by [Samarth Bhamare](https://github.com/Samarth0211) | [Claude Skills Hub](https://clskillshub.com)
